@@ -1,0 +1,43 @@
+{
+  "name": "bb-plugin-custom-ai-endpoints",
+  "version": "0.1.0",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asynco-dev/bb-plugin-custom-ai-endpoints.git"
+  },
+  "bugs": {
+    "url": "https://github.com/asynco-dev/bb-plugin-custom-ai-endpoints/issues"
+  },
+  "keywords": [
+    "bb-plugin",
+    "thread-titles",
+    "commit-messages",
+    "openai",
+    "anthropic"
+  ],
+  "engines": {
+    "bb": ">=0.51",
+    "bbPluginSdk": ">=0.6.216"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test"
+  },
+  "bb": {
+    "name": "Custom AI for Titles & Commits",
+    "description": "Use your own AI endpoint to generate thread titles and commit messages.",
+    "branding": {
+      "icon": "Zap"
+    },
+    "server": "./server.ts"
+  },
+  "bbMarketplace": {
+    "category": "agents-and-providers"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.216",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
